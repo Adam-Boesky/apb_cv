@@ -164,7 +164,7 @@ N-Body Simulator
 
 ## Publications
 
-refereed: 4 / first author: 3 / citations: 97 / h-index: 4 (2026-12-03)
+refereed: 4 / first author: 3 / citations: 97 / h-index: 4 (2026-12-04)
 
 ### Refereed publications
 
