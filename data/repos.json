@@ -2,7 +2,7 @@
   "data": {
     "user": {
       "pinnedItems": {
-        "totalCount": 6,
+        "totalCount": 5,
         "edges": [
           {
             "node": {
@@ -36,21 +36,6 @@
           },
           {
             "node": {
-              "name": "long_transients",
-              "description": "Finding long-duration transient candidates",
-              "url": "https://github.com/Adam-Boesky/long_transients",
-              "homepageUrl": "",
-              "forkCount": 0,
-              "stargazers": {
-                "totalCount": 0
-              },
-              "watchers": {
-                "totalCount": 1
-              }
-            }
-          },
-          {
-            "node": {
               "name": "Prost",
               "description": "A probabilistic host-galaxy association code. ",
               "url": "https://github.com/alexandergagliano/Prost",
@@ -66,25 +51,25 @@
           },
           {
             "node": {
-              "name": "HOOTSim",
-              "description": "N-Body Simulator",
-              "url": "https://github.com/jdinovi/HOOTSim",
+              "name": "ztforce",
+              "description": "PSF photometry on ZTF science images, calibrated against PanSTARRS",
+              "url": "https://github.com/Adam-Boesky/ztforce",
               "homepageUrl": null,
               "forkCount": 0,
               "stargazers": {
-                "totalCount": 2
+                "totalCount": 1
               },
               "watchers": {
-                "totalCount": 1
+                "totalCount": 0
               }
             }
           },
           {
             "node": {
-              "name": "ztforce",
-              "description": "PSF photometry on ZTF science images, calibrated against PanSTARRS",
-              "url": "https://github.com/Adam-Boesky/ztforce",
-              "homepageUrl": null,
+              "name": "apb_cv",
+              "description": "My CV",
+              "url": "https://github.com/Adam-Boesky/apb_cv",
+              "homepageUrl": "",
               "forkCount": 0,
               "stargazers": {
                 "totalCount": 1

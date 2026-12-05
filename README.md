@@ -156,15 +156,11 @@ COMPAS rapid binary population synthesis code
 stars / 5 forks)  
 A probabilistic host-galaxy association code.
 
-[**HOOTSim**](https://github.com/jdinovi/HOOTSim) — *Lead Developer* (2
-stars / 0 forks)  
-N-Body Simulator
-
 </div>
 
 ## Publications
 
-refereed: 4 / first author: 3 / citations: 97 / h-index: 4 (2026-12-04)
+refereed: 4 / first author: 3 / citations: 97 / h-index: 4 (2026-12-05)
 
 ### Refereed publications
 
