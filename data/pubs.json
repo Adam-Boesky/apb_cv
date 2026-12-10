@@ -59,7 +59,7 @@
       "Vigna-G{\\'o}mez, Alejandro",
       "Willcox, Reinhold"
     ],
-    "citations": 35,
+    "citations": 34,
     "doctype": "article",
     "doi": "10.3847/1538-4365/adf8d0",
     "page": 43,
@@ -107,25 +107,6 @@
     "pubdate": "2025-06-00",
     "title": "RESOLVE: Rare Event Surrogate Likelihood for Gravitational Wave Paleontology Parameter Estimation",
     "url": "https://ui.adsabs.harvard.edu/abs/2025arXiv250600757S",
-    "volume": null,
-    "year": "2025"
-  },
-  {
-    "arxiv": null,
-    "authors": [
-      "Gagliano, Alex",
-      "de Soto, Kaylee",
-      "Boesky, Adam",
-      "Manning, T. Andrew"
-    ],
-    "citations": 7,
-    "doctype": "software",
-    "doi": "10.5281/zenodo.15397886",
-    "page": null,
-    "pub": "Zenodo",
-    "pubdate": "2025-05-13",
-    "title": "alexandergagliano/Prost: v1.2.11",
-    "url": "https://ui.adsabs.harvard.edu/abs/2025zndo..15397886G",
     "volume": null,
     "year": "2025"
   },
