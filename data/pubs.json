@@ -113,6 +113,25 @@
   {
     "arxiv": null,
     "authors": [
+      "Gagliano, Alex",
+      "de Soto, Kaylee",
+      "Boesky, Adam",
+      "Manning, T. Andrew"
+    ],
+    "citations": 7,
+    "doctype": "software",
+    "doi": "10.5281/zenodo.15397886",
+    "page": null,
+    "pub": "Zenodo",
+    "pubdate": "2025-05-13",
+    "title": "alexandergagliano/Prost: v1.2.11",
+    "url": "https://ui.adsabs.harvard.edu/abs/2025zndo..15397886G",
+    "volume": null,
+    "year": "2025"
+  },
+  {
+    "arxiv": null,
+    "authors": [
       "Boesky, Adam",
       "Villar, Victoria",
       "Hsu, Brian"
