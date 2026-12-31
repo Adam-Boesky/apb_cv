@@ -148,7 +148,7 @@ by first inferring their host’s properties
 PSF photometry on ZTF science images, calibrated against PanSTARRS
 
 [**COMPAS**](https://github.com/TeamCOMPAS/COMPAS) — *Developer* (92
-stars / 85 forks)  
+stars / 86 forks)  
 COMPAS rapid binary population synthesis code
 [\[docs\]](http://compas.science)
 
@@ -160,7 +160,7 @@ A probabilistic host-galaxy association code.
 
 ## Publications
 
-refereed: 4 / first author: 3 / citations: 100 / h-index: 4 (2026-12-29)
+refereed: 4 / first author: 3 / citations: 100 / h-index: 4 (2026-12-31)
 
 ### Refereed publications
 
