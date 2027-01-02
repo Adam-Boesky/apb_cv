@@ -160,7 +160,7 @@ A probabilistic host-galaxy association code.
 
 ## Publications
 
-refereed: 4 / first author: 3 / citations: 100 / h-index: 4 (2027-01-01)
+refereed: 4 / first author: 3 / citations: 100 / h-index: 4 (2027-01-02)
 
 ### Refereed publications
 
